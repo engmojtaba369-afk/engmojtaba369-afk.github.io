@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>م. مجتبى إدريس — مهندس معماري ومخطط حضري | Mojtaba Idris — Architect</title>
+<meta name="description" content="ملف أعمال م. مجتبى إدريس ومرجع شامل لكود البناء السعودي واشتراطات الأمانات والعمارة السعودية | Portfolio of Mojtaba Idris and a reference hub for Saudi building regulations.">
+<meta property="og:title" content="Mojtaba Idris — Architect & Urban Planner">
+<meta property="og:description" content="Portfolio + Saudi building regulations reference hub.">
+<meta property="og:image" content="assets/img/projects/p05/01.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f1b2b'/><path d='M14 48V22l18-10 18 10v26' fill='none' stroke='%23c9a66b' stroke-width='5'/><path d='M26 48V34h12v14' fill='none' stroke='%23c9a66b' stroke-width='5'/></svg>">
+<link rel="stylesheet" href="assets/css/site.css">
+<!-- Analytics (optional): create a free account at goatcounter.com, then uncomment and replace YOURCODE
+<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script> -->
+</head>
+<body>
+<div id="progress"></div>
+<div id="glow"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand"><span class="logo">م</span><span class="bn" data-i18n="brand">م. مجتبى إدريس</span></a>
+  <nav class="links" id="links">
+    <a href="#about" data-i18n="nav_about">نبذة</a>
+    <a href="#projects" data-i18n="nav_projects">المشاريع</a>
+    <a href="#experience" data-i18n="nav_exp">الخبرة</a>
+    <a href="#services" data-i18n="nav_srv">الخدمات</a>
+    <a href="#hub" class="hub-link" data-i18n="nav_hub">المرجع الهندسي</a>
+    <a href="#contact" data-i18n="nav_contact">تواصل</a>
+  </nav>
+  <div class="tools">
+    <button id="langBtn" class="pill" aria-label="language">EN</button>
+    <button id="themeBtn" class="pill icon" aria-label="theme">☀</button>
+    <button id="menuBtn" class="pill icon burger" aria-label="menu">☰</button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="slides" id="slides"></div>
+  <canvas id="grid"></canvas>
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <div class="eyebrow reveal" data-i18n="hero_kicker">مهندس معماري · مخطط حضري · متخصص BIM</div>
+    <h1 class="reveal"><span data-i18n="hero_name">مجتبى محمد عبدالله إدريس</span></h1>
+    <p class="typed reveal"><span id="typed"></span><i class="caret">|</i></p>
+    <div class="cta reveal">
+      <a href="#projects" class="btn gold" data-i18n="cta_work">استعرض الأعمال</a>
+      <a href="#hub" class="btn ghost" data-i18n="cta_hub">المرجع الهندسي</a>
+      <a href="files/Mojtaba_Idris_CV_2026.pdf" download class="btn ghost" data-i18n="cta_cv">تحميل السيرة الذاتية</a>
+    </div>
+  </div>
+  <div class="hero-meta">
+    <div class="slide-cap" id="slideCap"></div>
+    <div class="dots" id="dots"></div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="scroll"><span></span></a>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats-band">
+  <div class="stat"><b data-count="50" data-suffix="+">0</b><span data-i18n="st1">مشروع معماري</span></div>
+  <div class="stat"><b data-count="23">0</b><span data-i18n="st2">مشروعاً معروضاً</span></div>
+  <div class="stat"><b data-count="98800" data-sep="1">0</b><span data-i18n="st3">م² أكبر مشروع</span></div>
+  <div class="stat"><b data-count="230" data-suffix="+" id="stImgs">0</b><span data-i18n="st6">لقطة ومخطط معروض</span></div>
+  <div class="stat"><b data-count="6">0</b><span data-i18n="st4">سنوات خبرة في بلدين</span></div>
+  <div class="stat"><b data-count="19">0</b><span data-i18n="st5">طرازاً في دليل الهوية</span></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="sec about">
+  <div class="about-photo reveal">
+    <div class="frame"><img src="assets/img/profile.jpg" alt="Mojtaba Idris"></div>
+    <div class="badge"><b>SCE</b><span>1227210</span></div>
+  </div>
+  <div class="about-txt">
+    <div class="eyebrow reveal" data-i18n="ab_k">نبذة</div>
+    <h2 class="reveal" data-i18n="ab_h">تصميم يحترم الهوية، ويلتزم بالكود، ويصل إلى الرخصة.</h2>
+    <p class="reveal" data-i18n="ab_p1">مهندس معماري ومخطط حضري معتمد من الهيئة السعودية للمهندسين، ومدير قسم التصميم المعماري في مكتب المرحلة الأولى للاستشارات الهندسية بجدة. أقود المشروع من الفكرة والتصميم والإظهار ثلاثي الأبعاد حتى الرفع على منصات الأمانة واستخراج الرخصة، مع تنسيق كامل بين التخصصات.</p>
+    <p class="reveal" data-i18n="ab_p2">أعمل على المشاريع السكنية والتجارية والصناعية والعمارة الحجازية، وأدمج أدوات الذكاء الاصطناعي ومنهجيات BIM لرفع الجودة وتسريع التسليم.</p>
+    <div class="skills reveal" id="skills"></div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="sec projects">
+  <div class="sec-head">
+    <div class="eyebrow reveal" data-i18n="pr_k">الأعمال</div>
+    <h2 class="reveal" data-i18n="pr_h">مشاريع مختارة</h2>
+    <p class="lead reveal" id="prLead"></p>
+  </div>
+
+  <!-- cinematic showcase -->
+  <div class="show reveal" id="show">
+    <div class="show-stage" id="showStage">
+      <div class="ss-imgs" id="ssImgs"></div>
+      <div class="ss-shade"></div>
+      <div class="ss-info" id="ssInfo"></div>
+      <div class="ss-bar"><i id="ssBar"></i></div>
+    </div>
+    <ol class="show-list" id="showList"></ol>
+  </div>
+
+  <!-- archive -->
+  <div class="arch-head reveal">
+    <h3 data-i18n="pr_all">الأرشيف الكامل</h3>
+    <div class="arch-tools">
+      <div class="filters" id="filters"></div>
+      <label class="mini-search"><span>⌕</span><input id="pq" type="search" data-i18n-ph="pr_search" placeholder="ابحث باسم المشروع أو الحي..."></label>
+    </div>
+  </div>
+  <div class="pgrid" id="pgrid"></div>
+  <div class="adslot" data-slot="projects" hidden></div>
+  <div class="center reveal"><a class="btn ghost" href="files/Mojtaba_Idris_Portfolio_2026.pdf" download data-i18n="pr_pdf">تحميل ملف الأعمال PDF</a></div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="sec exp">
+  <div class="sec-head"><div class="eyebrow reveal" data-i18n="ex_k">المسيرة</div><h2 class="reveal" data-i18n="ex_h">الخبرة العملية</h2></div>
+  <div class="timeline" id="timeline"></div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" class="sec services">
+  <div class="sec-head">
+    <div class="eyebrow reveal" data-i18n="sv_k">مجالات خبرتي</div>
+    <h2 class="reveal" data-i18n="sv_h">مجالات خبرتي والخدمات عبر المكتب</h2>
+    <p class="lead reveal" data-i18n="sv_p"></p>
+  </div>
+  <div class="office-band reveal" id="officeBand"></div>
+  <div class="svgrid" id="svgrid"></div>
+  <div class="steps reveal" id="howSteps"></div>
+</section>
+
+<!-- ============ HUB ============ -->
+<section id="hub" class="sec hub">
+  <div class="hub-hero">
+    <div class="eyebrow reveal" data-i18n="hb_k">مرجع مفتوح لكل مهندس</div>
+    <h2 class="reveal" data-i18n="hb_h">المرجع الهندسي السعودي</h2>
+    <p class="reveal" data-i18n="hb_p">كود البناء، اشتراطات وزارة البلديات والإسكان، منصة بلدي، الطرز الـ19 للعمارة السعودية، وأمانات المملكة الـ17 — في مكان واحد، بروابط رسمية مباشرة.</p>
+    <div class="search reveal"><span>⌕</span><input id="q" type="search" data-i18n-ph="hb_search" placeholder="ابحث: كود، رخصة، مصانع، الحجازية، جدة..."><kbd>/</kbd></div>
+    <div class="tabs reveal" id="tabs">
+      <button data-tab="assist" class="on" data-i18n="tb_assist">✦ مساعد المطابقة</button>
+      <button data-tab="links" data-i18n="tb_links">المكتبة</button>
+      <button data-tab="journey" data-i18n="tb_journey">رحلة الرخصة</button>
+      <button data-tab="styles" data-i18n="tb_styles">الطرز الـ19</button>
+      <button data-tab="amanat" data-i18n="tb_amanat">الأمانات الـ17</button>
+      <button data-tab="tools" data-i18n="tb_tools">أدوات المهندس</button>
+      <button data-tab="glossary" data-i18n="tb_gloss">القاموس</button>
+      <button data-tab="videos" data-i18n="tb_videos">فيديوهات تعليمية</button>
+      <button data-tab="saved" data-i18n="tb_saved">المحفوظات ★</button>
+    </div>
+  </div>
+
+  <div class="pane on" id="pane-assist">
+    <div class="assist">
+      <form class="as-form card" id="asForm" onsubmit="return false">
+        <h3 data-i18n="as_h">أخبرني عن مشروعك</h3>
+        <p class="muted" data-i18n="as_p">٦ أسئلة سريعة، وأجهّز لك المراجع الرسمية الخاصة بأمانتك وقائمة تدقيق لمخططاتك.</p>
+        <div class="seg" id="asWhere"><button type="button" data-v="ksa" class="on" data-i18n="as_ksa">داخل المملكة</button><button type="button" data-v="abroad" data-i18n="as_abroad">خارج المملكة</button></div>
+        <div class="as-ksa">
+          <label><span data-i18n="as_amanah">الأمانة</span><select id="asAm"></select></label>
+          <label><span data-i18n="as_city">المدينة / المحافظة / الحي</span><input id="asCity" data-i18n-ph="as_city_ph" placeholder="مثال: جدة — حي البشائر"></label>
+          <label><span data-i18n="as_style">الطراز المعماري المعتمد</span><select id="asStyle"></select></label>
+        </div>
+        <div class="as-abroad" hidden>
+          <label><span data-i18n="as_country">الدولة</span><select id="asCountry"></select></label>
+        </div>
+        <label><span data-i18n="as_type">نوع المبنى</span><select id="asType"></select></label>
+        <label><span data-i18n="as_stage">المرحلة / الطلب</span><select id="asStage"></select></label>
+        <div class="row3">
+          <label><span data-i18n="t1_land">مساحة الأرض (م²)</span><input type="number" id="asLand" min="0" placeholder="600"></label>
+          <label><span data-i18n="as_floors">عدد الأدوار</span><input type="number" id="asFl" min="1" placeholder="2"></label>
+          <label><span data-i18n="t1_cov">نسبة البناء المسموحة (%)</span><input type="number" id="asCov" min="0" max="100" placeholder="60"></label>
+        </div>
+        <div class="drop" id="asDrop"><input type="file" id="asFile" multiple accept=".pdf,.dwg,.dxf,.rvt,.ifc,.jpg,.png"><b data-i18n="as_drop">ارفع مخططاتك هنا (PDF / DWG / RVT / IFC)</b><span data-i18n="as_drop2">تبقى الملفات على جهازك — لا تُرسل لأي خادم. ستُرفق أسماؤها في طلب المراجعة، وترسل الملفات نفسها في واتساب.</span><ul id="asFiles"></ul></div>
+      </form>
+      <div class="as-out" id="asOut"></div>
+    </div>
+  </div>
+
+  <div class="pane" id="pane-journey"><ol class="journey" id="journey"></ol><p class="note" data-i18n="jr_note">مسار استرشادي عام؛ تختلف التفاصيل بين الأمانات ونوع المبنى. ارجع دائماً لمنصة بلدي وأمانتك.</p></div>
+
+  <div class="pane" id="pane-links">
+    <div class="chips" id="cats"></div>
+    <div class="rgrid" id="rgrid"></div>
+  </div>
+
+  <div class="pane" id="pane-styles">
+    <div class="regions" id="regions"></div>
+    <div class="sgrid" id="sgrid"></div>
+    <p class="note" data-i18n="st_note">تطبيق الموجهات التصميمية إلزامي للحصول على رخص البناء في المدن المشمولة بمراحل التطبيق. راجع صفحة الطراز للأدلة التطبيقية (الفلل، المباني منخفضة الارتفاع) وخرائط التوزيع.</p>
+  </div>
+
+  <div class="pane" id="pane-amanat">
+    <div class="agrid" id="agrid"></div>
+    <p class="note" data-i18n="am_note">الروابط تؤدي للموقع الرسمي لكل أمانة، وما لم يتسنَّ التحقق من رابطه يؤدي إلى دليل الأمانات في وزارة البلديات والإسكان.</p>
+  </div>
+
+  <div class="pane" id="pane-tools">
+    <div class="tools-grid">
+      <div class="tool card">
+        <h3 data-i18n="t1_h">حاسبة مسطحات البناء</h3>
+        <p class="muted" data-i18n="t1_p">أدخل القيم المسموحة لموقعك من القرار المساحي واشتراطات المنطقة.</p>
+        <label><span data-i18n="t1_land">مساحة الأرض (م²)</span><input type="number" id="c_land" value="600" min="0"></label>
+        <label><span data-i18n="t1_cov">نسبة البناء المسموحة (%)</span><input type="number" id="c_cov" value="60" min="0" max="100"></label>
+        <label><span data-i18n="t1_fl">عدد الأدوار المتكررة</span><input type="number" id="c_fl" value="2" min="1"></label>
+        <label><span data-i18n="t1_an">نسبة الملحق من الدور (%)</span><input type="number" id="c_an" value="50" min="0" max="100"></label>
+        <div class="out" id="c_out"></div>
+      </div>
+      <div class="tool card">
+        <h3 data-i18n="t2_h">قائمة تدقيق قبل الرفع على بلدي</h3>
+        <p class="muted" data-i18n="t2_p">قائمة استرشادية — تُحفظ في متصفحك.</p>
+        <ul class="check" id="checklist"></ul>
+        <div class="bar"><i id="chkbar"></i></div>
+        <button class="btn ghost sm" id="chkReset" data-i18n="t2_reset">إعادة تعيين</button>
+      </div>
+      <div class="tool card">
+        <h3 data-i18n="t3_h">محوّل الوحدات</h3>
+        <label><span data-i18n="t3_v">القيمة</span><input type="number" id="u_v" value="100"></label>
+        <label><span data-i18n="t3_t">التحويل</span>
+          <select id="u_t">
+            <option value="m2ft2">m² → ft²</option><option value="ft2m2">ft² → m²</option>
+            <option value="mft">m → ft</option><option value="ftm">ft → m</option>
+            <option value="kNkgf">kN → kgf</option><option value="mpapsi">MPa → psi</option>
+          </select></label>
+        <div class="out big" id="u_out"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pane" id="pane-glossary"><div class="ggrid" id="ggrid"></div></div>
+  <div class="pane" id="pane-videos"><p class="note" data-i18n="vd_note">كل بطاقة تفتح أحدث الفيديوهات على يوتيوب في الموضوع نفسه، فتبقى محدثة دائماً.</p><div class="vgrid" id="vgrid"></div></div>
+
+  <div class="pane" id="pane-saved"><div class="rgrid" id="sgrid2"></div><p class="note" id="savedEmpty" data-i18n="sv_empty">اضغط ★ على أي مرجع لحفظه هنا.</p></div>
+
+  <div class="adslot" data-slot="hub" hidden></div>
+  <div class="partners reveal" id="partners" hidden><div class="eyebrow" data-i18n="pt_h">شركاء ورعاة المرجع</div><div class="ptgrid" id="ptGrid"></div></div>
+  <div class="hub-cta reveal">
+    <div><b data-i18n="hc_h">هل وجدت هذا المرجع مفيداً؟</b><span data-i18n="hc_p">شاركه مع زملائك، واقترح رابطاً رسمياً أو صحّح معلومة لتعم الفائدة.</span></div>
+    <div class="cta"><button class="btn gold sm" id="shareHub" data-i18n="hc_share">مشاركة المرجع</button><a class="btn ghost sm" id="suggestLink" target="_blank" rel="noopener" data-i18n="hc_sug">اقترح رابطاً</a></div>
+  </div>
+  <p class="disclaimer" data-i18n="hb_disc">هذا المرجع تجميع شخصي لروابط رسمية لتسهيل الوصول، وليس بديلاً عن النصوص الرسمية. تحقق دائماً من آخر إصدار لدى الجهة المختصة.</p>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="sec contact">
+  <div class="c-in">
+    <div class="eyebrow reveal" data-i18n="ct_k">لنعمل معاً</div>
+    <h2 class="reveal" data-i18n="ct_h">لديك مشروع أو فرصة؟</h2>
+    <p class="reveal" data-i18n="ct_p">متاح لفرص العمل والتعاون في التصميم المعماري واستخراج الرخص والهوية العمرانية.</p>
+    <form class="qform reveal" id="qform" onsubmit="return false">
+      <input id="qName" data-i18n-ph="qf_name" placeholder="الاسم / اسم المكتب">
+      <select id="qSrv"></select>
+      <input id="qCity" data-i18n-ph="qf_city" placeholder="المدينة">
+      <textarea id="qMsg" rows="2" data-i18n-ph="qf_msg" placeholder="نبذة عن المشروع أو الفرصة..."></textarea>
+      <button class="btn gold" id="qSend" data-i18n="qf_send">إرسال عبر واتساب ↗</button>
+    </form>
+    <div class="c-cards reveal">
+      <a class="c-card" data-wa="hello" href="https://wa.me/966506283420" target="_blank" rel="noopener"><b>WhatsApp</b><span dir="ltr">+966 50 628 3420</span></a>
+      <a class="c-card" href="mailto:eng.mojtaba369@gmail.com"><b data-i18n="ct_mail">البريد</b><span dir="ltr">eng.mojtaba369@gmail.com</span></a>
+      <a class="c-card" href="https://www.linkedin.com/in/mojtaba-mohammed-10b83537b" target="_blank" rel="noopener"><b>LinkedIn</b><span dir="ltr">mojtaba-mohammed</span></a>
+    </div>
+    <div class="cta reveal">
+      <a href="files/Mojtaba_Idris_CV_2026.pdf" download class="btn gold" data-i18n="cta_cv">تحميل السيرة الذاتية</a>
+      <a href="files/Mojtaba_Idris_Portfolio_2026.pdf" download class="btn ghost" data-i18n="pr_pdf">تحميل ملف الأعمال PDF</a>
+      <button class="btn ghost" id="vcard" data-i18n="ct_vcf">حفظ جهة الاتصال</button>
+    </div>
+  </div>
+  <footer><span data-i18n="ft">© 2026 م. مجتبى محمد عبدالله إدريس · جدة، المملكة العربية السعودية</span><a href="privacy.html" data-i18n="pv">الخصوصية</a><a href="#home" data-i18n="top">↑ للأعلى</a></footer>
+</section>
+
+<!-- ============ CASE STUDY ============ -->
+<div class="cs" id="cs" aria-hidden="true">
+  <div class="cs-top"><button class="cs-x" data-close aria-label="close">✕</button><div class="cs-nav"><button id="csPrev">‹</button><span id="csIdx"></span><button id="csNext">›</button></div></div>
+  <div class="cs-scroll" id="csScroll">
+    <header class="cs-hero" id="csHero"></header>
+    <div class="cs-body">
+      <aside class="cs-info" id="csInfo"></aside>
+      <div class="cs-gal">
+        <div class="cs-tabs" id="csTabs"></div>
+        <div class="masonry" id="csGal"></div>
+      </div>
+    </div>
+    <div class="cs-next" id="csNextCard"></div>
+  </div>
+</div>
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb-x" data-lbclose>✕</button><button class="lb-p">‹</button><button class="lb-n">›</button>
+  <img id="lbImg" alt=""><div class="lb-c" id="lbCap"></div>
+</div>
+
+<script src="data/projects.js"></script>
+<script src="data/references.js"></script>
+<script src="data/extra.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
