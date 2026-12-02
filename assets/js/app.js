@@ -11,9 +11,9 @@
   const T = {
     ar: {
       brand: "م. مجتبى إدريس", nav_about: "نبذة", nav_projects: "المشاريع", nav_exp: "الخبرة", nav_hub: "المرجع الهندسي", nav_guides: "مكتبة الأدلة", gb_k: "جديد", gb_h: "مكتبة الأدلة الهندسية السعودية", gb_p: "أدلة مبسطة من المصادر الرسمية: رخصة البناء، الاشتراطات، كود البناء، الهوية العمرانية، وكل التخصصات ←", nav_contact: "تواصل",
-      hero_kicker: "مهندس معماري · مخطط حضري · متخصص BIM", hero_name: "مجتبى محمد عبدالله إدريس",
+      hero_kicker: "مهندس معماري · مخطط حضري · تنسيق التصميم و BIM", hero_name: "مجتبى محمد عبدالله إدريس",
       typed: ["مدير قسم التصميم المعماري — جدة", "من الفكرة إلى الرخصة على منصة بلدي", "عمارة حجازية بروح معاصرة", "Revit · AutoCAD · Lumion · AI"],
-      cta_work: "استعرض الأعمال", cta_hub: "المرجع الهندسي", cta_cv: "تحميل السيرة الذاتية",
+      cta_work: "استعرض الأعمال", cta_hub: "المرجع الهندسي", cta_cv: "تحميل السيرة الذاتية", cta_cv_en: "السيرة الذاتية بالإنجليزية",
       st1: "مشروع معماري", st2: "مشروعاً معروضاً", st3: "م² أكبر مشروع", st4: "تقليص دورة التصميم", st5: "طرازاً في دليل الهوية",
       ab_k: "نبذة", ab_h: "تصميم يحترم الهوية، ويلتزم بالكود، ويصل إلى الرخصة.",
       ab_p1: "مهندس معماري ومخطط حضري معتمد من الهيئة السعودية للمهندسين، ومدير قسم التصميم المعماري في مكتب المرحلة الأولى للاستشارات الهندسية بجدة. أقود المشروع من الفكرة والتصميم والإظهار ثلاثي الأبعاد حتى الرفع على منصات الأمانة واستخراج الرخصة، مع تنسيق كامل بين التخصصات.",
@@ -42,9 +42,9 @@
     },
     en: {
       brand: "Eng. Mojtaba Idris", nav_about: "About", nav_projects: "Projects", nav_exp: "Experience", nav_hub: "Engineering Hub", nav_guides: "Guides", gb_k: "New", gb_h: "Saudi Engineering Guides Library", gb_p: "Plain-language guides from official sources (Arabic): building permits, regulations, SBC, urban identity and every discipline →", nav_contact: "Contact",
-      hero_kicker: "Architect · Urban Planner · BIM Specialist", hero_name: "Mojtaba Mohammed Abdullah Idris",
+      hero_kicker: "Architect · Urban Planner · Design Coordination & BIM", hero_name: "Mojtaba Mohammed Abdullah Idris",
       typed: ["Head of Architectural Design — Jeddah", "From concept to Balady permit", "Hejazi architecture, contemporary spirit", "Revit · AutoCAD · Lumion · AI"],
-      cta_work: "View work", cta_hub: "Engineering hub", cta_cv: "Download CV",
+      cta_work: "View work", cta_hub: "Engineering hub", cta_cv: "Download CV", cta_cv_en: "English CV (ATS)",
       st1: "architectural projects", st2: "projects showcased", st3: "m² largest project", st4: "shorter design cycle", st5: "styles in the identity guide",
       ab_k: "About", ab_h: "Design that respects identity, follows the code, and gets permitted.",
       ab_p1: "Licensed architect and urban planner (Saudi Council of Engineers) and Head of Architectural Design at First Phase Engineering Consultants, Jeddah. I lead projects from concept, design and 3D visualisation through municipal platforms to the building permit, with full multidisciplinary coordination.",
@@ -177,6 +177,7 @@
     document.documentElement.lang = L;
     document.documentElement.dir = L === "ar" ? "rtl" : "ltr";
     $("#langBtn").textContent = L === "ar" ? "EN" : "ع";
+    $$("[data-href-"+L+"]").forEach(e => { e.setAttribute("href", e.getAttribute("data-href-"+L)); });
     $$("[data-i18n]").forEach(e => { const v = T[L][e.dataset.i18n]; if (typeof v === "string") e.textContent = v; else if (typeof v === "function" && v.length === 1) e.textContent = v(OFFICE[L]); });
     $$("[data-i18n-ph]").forEach(e => e.placeholder = t(e.dataset.i18nPh));
     renderAll();
