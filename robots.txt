@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://engmojtaba369-afk.github.io/sitemap.xml

@@ -10,7 +10,7 @@
   /* ---------------- i18n ---------------- */
   const T = {
     ar: {
-      brand: "م. مجتبى إدريس", nav_about: "نبذة", nav_projects: "المشاريع", nav_exp: "الخبرة", nav_hub: "المرجع الهندسي", nav_contact: "تواصل",
+      brand: "م. مجتبى إدريس", nav_about: "نبذة", nav_projects: "المشاريع", nav_exp: "الخبرة", nav_hub: "المرجع الهندسي", nav_guides: "مكتبة الأدلة", gb_k: "جديد", gb_h: "مكتبة الأدلة الهندسية السعودية", gb_p: "أدلة مبسطة من المصادر الرسمية: رخصة البناء، الاشتراطات، كود البناء، الهوية العمرانية، وكل التخصصات ←", nav_contact: "تواصل",
       hero_kicker: "مهندس معماري · مخطط حضري · متخصص BIM", hero_name: "مجتبى محمد عبدالله إدريس",
       typed: ["مدير قسم التصميم المعماري — جدة", "من الفكرة إلى الرخصة على منصة بلدي", "عمارة حجازية بروح معاصرة", "Revit · AutoCAD · Lumion · AI"],
       cta_work: "استعرض الأعمال", cta_hub: "المرجع الهندسي", cta_cv: "تحميل السيرة الذاتية",
@@ -41,7 +41,7 @@
       skills: [["Revit / BIM", "خبير", 95], ["AutoCAD", "خبير", 95], ["Lumion", "متقدم", 85], ["SketchUp", "متقدم", 85], ["3ds Max + V-Ray", "متقدم", 80], ["Unreal Engine", "متقدم", 75], ["بلدي ومعتمد والرخص", "خبير", 92], ["الذكاء الاصطناعي", "متقدم", 88]]
     },
     en: {
-      brand: "Eng. Mojtaba Idris", nav_about: "About", nav_projects: "Projects", nav_exp: "Experience", nav_hub: "Engineering Hub", nav_contact: "Contact",
+      brand: "Eng. Mojtaba Idris", nav_about: "About", nav_projects: "Projects", nav_exp: "Experience", nav_hub: "Engineering Hub", nav_guides: "Guides", gb_k: "New", gb_h: "Saudi Engineering Guides Library", gb_p: "Plain-language guides from official sources (Arabic): building permits, regulations, SBC, urban identity and every discipline →", nav_contact: "Contact",
       hero_kicker: "Architect · Urban Planner · BIM Specialist", hero_name: "Mojtaba Mohammed Abdullah Idris",
       typed: ["Head of Architectural Design — Jeddah", "From concept to Balady permit", "Hejazi architecture, contemporary spirit", "Revit · AutoCAD · Lumion · AI"],
       cta_work: "View work", cta_hub: "Engineering hub", cta_cv: "Download CV",

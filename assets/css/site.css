@@ -540,3 +540,6 @@ html[dir=rtl] .flag.sd:after{inset-inline-start:auto;right:0}
 footer a{margin-inline-start:16px}
 .office-band .ob-links{grid-column:2;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.82rem}.office-band .ob-links a{color:var(--gold)}.office-band small{font-size:.78rem}
 .pt-act{display:flex;align-items:center;gap:12px;margin-top:12px}.pt-web{font-size:.8rem;color:var(--gold)}
+.guides-banner{display:flex;flex-direction:column;gap:6px;margin:30px 0;padding:22px 26px;border:1px solid var(--gold);border-radius:var(--r);background:linear-gradient(120deg,color-mix(in srgb,var(--gold) 14%,var(--card)),var(--card));transition:.3s}
+.guides-banner:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.guides-banner b{font-size:1.25rem}.guides-banner span:last-child{color:var(--mute)}
