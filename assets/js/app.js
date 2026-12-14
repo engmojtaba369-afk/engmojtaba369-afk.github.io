@@ -327,7 +327,7 @@
     const idx = PROJECTS.indexOf(cp);
     $("#csIdx").textContent = `${cp.n} ${t("of")} ${String(PROJECTS.length).padStart(2, "0")}`;
     $("#csHero").style.backgroundImage = `url('${(rs[0] || cp.images[0]).s}')`;
-    $("#csHero").innerHTML = `<div class="ch-in"><span class="chip">${d.type}</span><h2>${d.title}</h2><p>${d.location} · ${cp.year}</p></div><div class="ch-n">${cp.n}</div>`;
+    $("#csHero").innerHTML = (cp.vid ? `<video class="ch-vid" src="${cp.vid}" autoplay muted loop playsinline></video>` : "") + `<div class="ch-in"><span class="chip">${d.type}</span><h2>${d.title}</h2><p>${d.location} · ${cp.year}</p></div><div class="ch-n">${cp.n}</div>`;
     const row = (k, v) => v ? `<div><dt>${t(k)}</dt><dd>${v}</dd></div>` : "";
     $("#csInfo").innerHTML = `<em class="alt-t">${L === "ar" ? cp.en.title : cp.ar.title}</em><dl>${row("m_client", d.client)}${row("m_loc", d.location)}${row("m_type", d.type)}${row("m_area", cp.area[L])}${row("m_year", cp.year)}${row("m_scope", d.scope)}</dl><p>${d.desc}</p>
       <div class="cs-count"><b>${rs.length}</b><span>${t("renders")}</span>${dw.length ? `<b>${dw.length}</b><span>${t("drawings")}</span>` : ""}</div>
@@ -354,7 +354,7 @@
   const stepCase = s => { const i = PROJECTS.indexOf(cp); openCase(PROJECTS[(i + s + PROJECTS.length) % PROJECTS.length].id); };
   $("#csPrev").addEventListener("click", () => stepCase(L === "ar" ? 1 : -1));
   $("#csNext").addEventListener("click", () => stepCase(L === "ar" ? -1 : 1));
-  const closeCase = () => { $("#cs").classList.remove("open"); document.body.style.overflow = ""; };
+  const closeCase = () => { const v = $("#csHero video"); if (v) v.pause(); $("#cs").classList.remove("open"); document.body.style.overflow = ""; };
   function openLb(i) { lbI = i; $("#lb").classList.add("open"); showLb(); }
   function showLb() { const im = $("#lbImg"); im.style.opacity = 0; const src = lbList[lbI].s; const tmp = new Image(); tmp.onload = () => { im.src = src; im.style.opacity = 1; }; tmp.src = src; $("#lbCap").textContent = `${cp[L].title} — ${lbI + 1} / ${lbList.length}`; }
   const lbStep = s => { lbI = (lbI + s + lbList.length) % lbList.length; showLb(); };

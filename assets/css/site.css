@@ -543,3 +543,6 @@ footer a{margin-inline-start:16px}
 .guides-banner{display:flex;flex-direction:column;gap:6px;margin:30px 0;padding:22px 26px;border:1px solid var(--gold);border-radius:var(--r);background:linear-gradient(120deg,color-mix(in srgb,var(--gold) 14%,var(--card)),var(--card));transition:.3s}
 .guides-banner:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .guides-banner b{font-size:1.25rem}.guides-banner span:last-child{color:var(--mute)}
+
+.ch-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.cs-hero:before{z-index:1}.ch-in,.ch-n{z-index:2}
