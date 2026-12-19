@@ -455,6 +455,18 @@ window.PROJECTS = [
   },
   "images": [
    {
+    "s": "assets/img/projects/p05/07.jpg",
+    "t": "assets/img/projects/p05/t/07.jpg",
+    "k": "render",
+    "r": 1.408
+   },
+   {
+    "s": "assets/img/projects/p05/08.jpg",
+    "t": "assets/img/projects/p05/t/08.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
     "s": "assets/img/projects/p05/01.jpg",
     "t": "assets/img/projects/p05/t/01.jpg",
     "k": "render",
@@ -464,7 +476,7 @@ window.PROJECTS = [
     "s": "assets/img/projects/p05/02.jpg",
     "t": "assets/img/projects/p05/t/02.jpg",
     "k": "render",
-    "r": 1.407
+    "r": 1.778
    },
    {
     "s": "assets/img/projects/p05/03.jpg",
@@ -481,8 +493,44 @@ window.PROJECTS = [
    {
     "s": "assets/img/projects/p05/05.jpg",
     "t": "assets/img/projects/p05/t/05.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/06.jpg",
+    "t": "assets/img/projects/p05/t/06.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/09.jpg",
+    "t": "assets/img/projects/p05/t/09.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/10.jpg",
+    "t": "assets/img/projects/p05/t/10.jpg",
     "k": "plan",
     "r": 1.484
+   },
+   {
+    "s": "assets/img/projects/p05/11.jpg",
+    "t": "assets/img/projects/p05/t/11.jpg",
+    "k": "plan",
+    "r": 1.208
+   },
+   {
+    "s": "assets/img/projects/p05/12.jpg",
+    "t": "assets/img/projects/p05/t/12.jpg",
+    "k": "plan",
+    "r": 1.158
+   },
+   {
+    "s": "assets/img/projects/p05/13.jpg",
+    "t": "assets/img/projects/p05/t/13.jpg",
+    "k": "plan",
+    "r": 1.156
    }
   ],
   "ar": {
@@ -500,7 +548,8 @@ window.PROJECTS = [
    "type": "Villa (G + 1 + annex)",
    "scope": "Design · Saudi Architecture guideline file · colour & material board",
    "desc": "A balanced sand-toned mass suited to the coastal climate, timber rawashin and arched solid-wood entrances, crowned by a frieze of repeated arched openings drawn from Hejazi ornament."
-  }
+  },
+  "vid": "assets/video/p05.mp4"
  },
  {
   "id": "p06",
@@ -518,34 +567,34 @@ window.PROJECTS = [
   },
   "images": [
    {
-    "s": "assets/img/projects/p06/01.jpg",
-    "t": "assets/img/projects/p06/t/01.jpg",
-    "k": "render",
-    "r": 1.76
-   },
-   {
-    "s": "assets/img/projects/p06/02.jpg",
-    "t": "assets/img/projects/p06/t/02.jpg",
-    "k": "render",
-    "r": 1.758
-   },
-   {
-    "s": "assets/img/projects/p06/03.jpg",
-    "t": "assets/img/projects/p06/t/03.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
     "s": "assets/img/projects/p06/04.jpg",
     "t": "assets/img/projects/p06/t/04.jpg",
     "k": "render",
-    "r": 1.778
+    "r": 1.76
    },
    {
     "s": "assets/img/projects/p06/05.jpg",
     "t": "assets/img/projects/p06/t/05.jpg",
     "k": "render",
-    "r": 1.778
+    "r": 1.758
+   },
+   {
+    "s": "assets/img/projects/p06/02.jpg",
+    "t": "assets/img/projects/p06/t/02.jpg",
+    "k": "render",
+    "r": 1.504
+   },
+   {
+    "s": "assets/img/projects/p06/01.jpg",
+    "t": "assets/img/projects/p06/t/01.jpg",
+    "k": "render",
+    "r": 0.919
+   },
+   {
+    "s": "assets/img/projects/p06/03.jpg",
+    "t": "assets/img/projects/p06/t/03.jpg",
+    "k": "render",
+    "r": 0.755
    },
    {
     "s": "assets/img/projects/p06/06.jpg",
@@ -605,7 +654,7 @@ window.PROJECTS = [
     "s": "assets/img/projects/p06/15.jpg",
     "t": "assets/img/projects/p06/t/15.jpg",
     "k": "render",
-    "r": 1.452
+    "r": 1.778
    },
    {
     "s": "assets/img/projects/p06/16.jpg",
@@ -616,6 +665,24 @@ window.PROJECTS = [
    {
     "s": "assets/img/projects/p06/17.jpg",
     "t": "assets/img/projects/p06/t/17.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p06/18.jpg",
+    "t": "assets/img/projects/p06/t/18.jpg",
+    "k": "render",
+    "r": 1.452
+   },
+   {
+    "s": "assets/img/projects/p06/19.jpg",
+    "t": "assets/img/projects/p06/t/19.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p06/20.jpg",
+    "t": "assets/img/projects/p06/t/20.jpg",
     "k": "plan",
     "r": 1.484
    }
@@ -635,7 +702,8 @@ window.PROJECTS = [
    "type": "Villa (G + 1 + annex)",
    "scope": "Design · urban-identity file · colour & material board",
    "desc": "Contemporary coastal Hejazi: a simple earth-toned volume, vertical timber louvres in the role of rawashin and a frieze of square openings, with integrated parking and planting."
-  }
+  },
+  "vid": "assets/video/p06.mp4"
  },
  {
   "id": "p07",
@@ -656,13 +724,13 @@ window.PROJECTS = [
     "s": "assets/img/projects/p07/01.jpg",
     "t": "assets/img/projects/p07/t/01.jpg",
     "k": "render",
-    "r": 1.778
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p07/02.jpg",
     "t": "assets/img/projects/p07/t/02.jpg",
     "k": "render",
-    "r": 1.778
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p07/03.jpg",
@@ -679,6 +747,42 @@ window.PROJECTS = [
    {
     "s": "assets/img/projects/p07/05.jpg",
     "t": "assets/img/projects/p07/t/05.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/06.jpg",
+    "t": "assets/img/projects/p07/t/06.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/07.jpg",
+    "t": "assets/img/projects/p07/t/07.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/08.jpg",
+    "t": "assets/img/projects/p07/t/08.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/09.jpg",
+    "t": "assets/img/projects/p07/t/09.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/10.jpg",
+    "t": "assets/img/projects/p07/t/10.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/11.jpg",
+    "t": "assets/img/projects/p07/t/11.jpg",
     "k": "render",
     "r": 1.778
    }
@@ -698,7 +802,8 @@ window.PROJECTS = [
    "type": "Commercial building",
    "scope": "Design · guideline file · day & night visualisation",
    "desc": "Retail and dining in the contemporary coastal Hejazi style: light beige facade, wide glazed shopfronts framed in timber, and a front plaza for parking and seating."
-  }
+  },
+  "vid": "assets/video/p07.mp4"
  },
  {
   "id": "p08",
@@ -1843,23 +1948,53 @@ window.PROJECTS = [
     "s": "assets/img/projects/p21/01.jpg",
     "t": "assets/img/projects/p21/t/01.jpg",
     "k": "render",
-    "r": 1.384
+    "r": 1.833
    },
    {
     "s": "assets/img/projects/p21/02.jpg",
     "t": "assets/img/projects/p21/t/02.jpg",
     "k": "render",
-    "r": 1.833
+    "r": 1.836
    },
    {
     "s": "assets/img/projects/p21/03.jpg",
     "t": "assets/img/projects/p21/t/03.jpg",
     "k": "render",
-    "r": 1.833
+    "r": 1.386
    },
    {
     "s": "assets/img/projects/p21/04.jpg",
     "t": "assets/img/projects/p21/t/04.jpg",
+    "k": "render",
+    "r": 1.525
+   },
+   {
+    "s": "assets/img/projects/p21/05.jpg",
+    "t": "assets/img/projects/p21/t/05.jpg",
+    "k": "render",
+    "r": 1.794
+   },
+   {
+    "s": "assets/img/projects/p21/06.jpg",
+    "t": "assets/img/projects/p21/t/06.jpg",
+    "k": "render",
+    "r": 1.383
+   },
+   {
+    "s": "assets/img/projects/p21/07.jpg",
+    "t": "assets/img/projects/p21/t/07.jpg",
+    "k": "render",
+    "r": 1.834
+   },
+   {
+    "s": "assets/img/projects/p21/08.jpg",
+    "t": "assets/img/projects/p21/t/08.jpg",
+    "k": "render",
+    "r": 1.834
+   },
+   {
+    "s": "assets/img/projects/p21/09.jpg",
+    "t": "assets/img/projects/p21/t/09.jpg",
     "k": "plan",
     "r": 0.718
    }
@@ -1879,7 +2014,8 @@ window.PROJECTS = [
    "type": "Villa",
    "scope": "",
    "desc": "Floor plans with an early AI-assisted facade and aerial study."
-  }
+  },
+  "vid": "assets/video/p21.mp4"
  },
  {
   "id": "p22",
@@ -1943,49 +2079,49 @@ window.PROJECTS = [
     "s": "assets/img/projects/p23/01.jpg",
     "t": "assets/img/projects/p23/t/01.jpg",
     "k": "render",
-    "r": 1.792
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p23/02.jpg",
     "t": "assets/img/projects/p23/t/02.jpg",
     "k": "render",
-    "r": 1.792
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p23/03.jpg",
     "t": "assets/img/projects/p23/t/03.jpg",
     "k": "render",
-    "r": 0.981
+    "r": 0.982
    },
    {
     "s": "assets/img/projects/p23/04.jpg",
     "t": "assets/img/projects/p23/t/04.jpg",
     "k": "render",
-    "r": 1.852
+    "r": 1.851
    },
    {
     "s": "assets/img/projects/p23/05.jpg",
     "t": "assets/img/projects/p23/t/05.jpg",
     "k": "render",
-    "r": 1.792
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p23/06.jpg",
     "t": "assets/img/projects/p23/t/06.jpg",
     "k": "render",
-    "r": 1.852
+    "r": 1.851
    },
    {
     "s": "assets/img/projects/p23/07.jpg",
     "t": "assets/img/projects/p23/t/07.jpg",
     "k": "render",
-    "r": 1.856
+    "r": 1.857
    },
    {
     "s": "assets/img/projects/p23/08.jpg",
     "t": "assets/img/projects/p23/t/08.jpg",
     "k": "render",
-    "r": 1.792
+    "r": 1.791
    },
    {
     "s": "assets/img/projects/p23/09.jpg",
@@ -1997,13 +2133,13 @@ window.PROJECTS = [
     "s": "assets/img/projects/p23/10.jpg",
     "t": "assets/img/projects/p23/t/10.jpg",
     "k": "render",
-    "r": 1.852
+    "r": 1.851
    },
    {
     "s": "assets/img/projects/p23/11.jpg",
     "t": "assets/img/projects/p23/t/11.jpg",
     "k": "render",
-    "r": 1.852
+    "r": 1.851
    },
    {
     "s": "assets/img/projects/p23/12.jpg",

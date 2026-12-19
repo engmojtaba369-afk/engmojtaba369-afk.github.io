@@ -306,7 +306,7 @@
       const d = p[L], rs = renders(p), size = p.tier === "A" ? "a" : p.tier === "B" ? "b" : "c";
       return `<article class="pc reveal s-${size}" data-id="${p.id}" tabindex="0" style="--d:${(i % 6) * 60}ms">
         <div class="pimg"><img loading="lazy" src="${(rs[0] || p.images[0]).t}" alt="${d.title}">${rs[1] ? `<img loading="lazy" class="alt" src="${rs[1].t}" alt="">` : ""}</div>
-        <span class="tag">${d.type}</span><span class="cnt">▣ ${p.images.length}</span>
+        <span class="tag">${d.type}</span><span class="cnt">${p.vid ? `<i class="film" title="${L === "ar" ? "فيلم المشروع" : "Project film"}">▶</i> ` : ""}▣ ${p.images.length}</span>
         <div class="meta"><div class="n">${p.n}</div><h3>${d.title}</h3><div class="sub">${d.location} · ${p.year}</div><div class="dots">${rs.slice(0, 6).map(() => "<i></i>").join("")}</div></div></article>`;
     }).join("");
     applyFilter();
@@ -356,11 +356,13 @@
   $("#csNext").addEventListener("click", () => stepCase(L === "ar" ? -1 : 1));
   const closeCase = () => { const v = $("#csHero video"); if (v) v.pause(); $("#cs").classList.remove("open"); document.body.style.overflow = ""; };
   function openLb(i) { lbI = i; $("#lb").classList.add("open"); showLb(); }
-  function showLb() { const im = $("#lbImg"); im.style.opacity = 0; const src = lbList[lbI].s; const tmp = new Image(); tmp.onload = () => { im.src = src; im.style.opacity = 1; }; tmp.src = src; $("#lbCap").textContent = `${cp[L].title} — ${lbI + 1} / ${lbList.length}`; }
+  function showLb() { const im = $("#lbImg"); im.style.opacity = 0; const src = lbList[lbI].s; const tmp = new Image(); tmp.onload = () => { im.src = src; im.style.opacity = 1; }; tmp.src = src; $("#lbCap").textContent = `${cp[L].title} — ${lbI + 1} / ${lbList.length}`;
+    [1, -1].forEach(d => { const n = lbList[(lbI + d + lbList.length) % lbList.length]; if (n) (new Image()).src = n.s; });
+    window.dispatchEvent(new CustomEvent("lb:show", { detail: { list: lbList, i: lbI, go: j => { lbI = j; showLb(); } } })); }
   const lbStep = s => { lbI = (lbI + s + lbList.length) % lbList.length; showLb(); };
-  $("#lb").addEventListener("click", e => { if (e.target.closest("[data-lbclose]") || e.target === $("#lb")) $("#lb").classList.remove("open"); if (e.target.closest(".lb-n")) lbStep(L === "ar" ? -1 : 1); if (e.target.closest(".lb-p")) lbStep(L === "ar" ? 1 : -1); });
+  $("#lb").addEventListener("click", e => { if (e.target.closest("[data-lbclose]") || (e.target === $("#lb") && !window.__lbZoomed)) $("#lb").classList.remove("open"); if (e.target.closest(".lb-n")) lbStep(L === "ar" ? -1 : 1); if (e.target.closest(".lb-p")) lbStep(L === "ar" ? 1 : -1); });
   let tx = null; $("#lb").addEventListener("touchstart", e => tx = e.touches[0].clientX, { passive: true });
-  $("#lb").addEventListener("touchend", e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) lbStep((dx < 0) === (L === "en") ? 1 : -1); tx = null; });
+  $("#lb").addEventListener("touchend", e => { if (tx === null || window.__lbZoomed || e.changedTouches.length > 1) { tx = null; return; } const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) lbStep((dx < 0) === (L === "en") ? 1 : -1); tx = null; });
   addEventListener("keydown", e => {
     const lbOpen = $("#lb").classList.contains("open"), csOpen = $("#cs").classList.contains("open");
     if (!lbOpen && !csOpen) { if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); location.hash = "#hub"; $("#q").focus(); } return; }
