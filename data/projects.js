@@ -80,8 +80,631 @@ window.PROJECTS = [
   }
  },
  {
-  "id": "p02",
+  "id": "p24",
   "n": "02",
+  "tier": "A",
+  "featured": true,
+  "year": 2026,
+  "cats": [
+   "residential"
+  ],
+  "area": {
+   "ar": "",
+   "en": ""
+  },
+  "images": [
+   {
+    "s": "assets/img/projects/p24/01.jpg",
+    "t": "assets/img/projects/p24/t/01.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/02.jpg",
+    "t": "assets/img/projects/p24/t/02.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/03.jpg",
+    "t": "assets/img/projects/p24/t/03.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/04.jpg",
+    "t": "assets/img/projects/p24/t/04.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/05.jpg",
+    "t": "assets/img/projects/p24/t/05.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/06.jpg",
+    "t": "assets/img/projects/p24/t/06.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/07.jpg",
+    "t": "assets/img/projects/p24/t/07.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/08.jpg",
+    "t": "assets/img/projects/p24/t/08.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/09.jpg",
+    "t": "assets/img/projects/p24/t/09.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/10.jpg",
+    "t": "assets/img/projects/p24/t/10.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/11.jpg",
+    "t": "assets/img/projects/p24/t/11.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/12.jpg",
+    "t": "assets/img/projects/p24/t/12.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/13.jpg",
+    "t": "assets/img/projects/p24/t/13.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/14.jpg",
+    "t": "assets/img/projects/p24/t/14.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/15.jpg",
+    "t": "assets/img/projects/p24/t/15.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/16.jpg",
+    "t": "assets/img/projects/p24/t/16.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/17.jpg",
+    "t": "assets/img/projects/p24/t/17.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/18.jpg",
+    "t": "assets/img/projects/p24/t/18.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/19.jpg",
+    "t": "assets/img/projects/p24/t/19.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/20.jpg",
+    "t": "assets/img/projects/p24/t/20.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/21.jpg",
+    "t": "assets/img/projects/p24/t/21.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/22.jpg",
+    "t": "assets/img/projects/p24/t/22.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/23.jpg",
+    "t": "assets/img/projects/p24/t/23.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/24.jpg",
+    "t": "assets/img/projects/p24/t/24.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/25.jpg",
+    "t": "assets/img/projects/p24/t/25.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/26.jpg",
+    "t": "assets/img/projects/p24/t/26.jpg",
+    "k": "render",
+    "r": 1.415
+   },
+   {
+    "s": "assets/img/projects/p24/27.jpg",
+    "t": "assets/img/projects/p24/t/27.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/28.jpg",
+    "t": "assets/img/projects/p24/t/28.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/29.jpg",
+    "t": "assets/img/projects/p24/t/29.jpg",
+    "k": "render",
+    "r": 1.5
+   },
+   {
+    "s": "assets/img/projects/p24/30.jpg",
+    "t": "assets/img/projects/p24/t/30.jpg",
+    "k": "plan",
+    "r": 0.905
+   },
+   {
+    "s": "assets/img/projects/p24/31.jpg",
+    "t": "assets/img/projects/p24/t/31.jpg",
+    "k": "plan",
+    "r": 1.544
+   },
+   {
+    "s": "assets/img/projects/p24/32.jpg",
+    "t": "assets/img/projects/p24/t/32.jpg",
+    "k": "plan",
+    "r": 0.819
+   },
+   {
+    "s": "assets/img/projects/p24/33.jpg",
+    "t": "assets/img/projects/p24/t/33.jpg",
+    "k": "plan",
+    "r": 0.839
+   },
+   {
+    "s": "assets/img/projects/p24/34.jpg",
+    "t": "assets/img/projects/p24/t/34.jpg",
+    "k": "plan",
+    "r": 1.077
+   },
+   {
+    "s": "assets/img/projects/p24/35.jpg",
+    "t": "assets/img/projects/p24/t/35.jpg",
+    "k": "plan",
+    "r": 0.819
+   }
+  ],
+  "book": [
+   {
+    "ar": "كتاب المشروع الكامل",
+    "en": "Full project book",
+    "href": "files/jazan-villa-book.pdf",
+    "pages": 44,
+    "mb": 7
+   }
+  ],
+  "ar": {
+   "title": "فيلا معاصرة – جيزان",
+   "client": "",
+   "location": "جيزان",
+   "type": "عمارة سكنية (أرضي + دوران + ملحق علوي)",
+   "scope": "التصميم المعماري من رسمة المالك إلى المخطط + الإظهار الخارجي + التصميم الداخلي لدور المالك + لوحة الخامات",
+   "desc": "بيت لعائلة وتحته أربع شقق: الأرضي للمواقف والمدخل، والدوران الأول والثاني بشقتين متماثلتين في كل دور، وبيت المالك في الأعلى. الواجهة بيضاء هادئة تكسرها كواسر خشبية رأسية وبرجولات على السطح. في دور المالك فناء بنافورة يتوسط الصالة، ومجلس للرجال ومجلس للحريم، وبيت شعر، وسطح عائلي مظلل."
+  },
+  "en": {
+   "title": "Contemporary Villa — Jazan",
+   "client": "",
+   "location": "Jazan",
+   "type": "Residential building (G + 2 + roof annex)",
+   "scope": "Architectural design from the owner's sketch to plans · exterior visualisation · interior design of the owner's floor · material board",
+   "desc": "A family home above four apartments: parking and entrance at ground level, two mirrored flats on each of the first and second floors, and the owner's home on top. A calm white facade broken by vertical timber fins and roof pergolas. The owner's floor wraps a fountain courtyard, with men's and women's majlis, a Bedouin-tent lounge and a shaded family terrace."
+  }
+ },
+ {
+  "id": "p05",
+  "n": "03",
+  "tier": "A",
+  "featured": true,
+  "year": "2026",
+  "cats": [
+   "residential",
+   "hejazi"
+  ],
+  "area": {
+   "ar": "",
+   "en": ""
+  },
+  "images": [
+   {
+    "s": "assets/img/projects/p05/01.jpg",
+    "t": "assets/img/projects/p05/t/01.jpg",
+    "k": "render",
+    "r": 1.776
+   },
+   {
+    "s": "assets/img/projects/p05/03.jpg",
+    "t": "assets/img/projects/p05/t/03.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/04.jpg",
+    "t": "assets/img/projects/p05/t/04.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/05.jpg",
+    "t": "assets/img/projects/p05/t/05.jpg",
+    "k": "render",
+    "r": 1.776
+   },
+   {
+    "s": "assets/img/projects/p05/06.jpg",
+    "t": "assets/img/projects/p05/t/06.jpg",
+    "k": "render",
+    "r": 1.776
+   },
+   {
+    "s": "assets/img/projects/p05/07.jpg",
+    "t": "assets/img/projects/p05/t/07.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/08.jpg",
+    "t": "assets/img/projects/p05/t/08.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/09.jpg",
+    "t": "assets/img/projects/p05/t/09.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/10.jpg",
+    "t": "assets/img/projects/p05/t/10.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/11.jpg",
+    "t": "assets/img/projects/p05/t/11.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/12.jpg",
+    "t": "assets/img/projects/p05/t/12.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/13.jpg",
+    "t": "assets/img/projects/p05/t/13.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/14.jpg",
+    "t": "assets/img/projects/p05/t/14.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/15.jpg",
+    "t": "assets/img/projects/p05/t/15.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/16.jpg",
+    "t": "assets/img/projects/p05/t/16.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/17.jpg",
+    "t": "assets/img/projects/p05/t/17.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p05/18.jpg",
+    "t": "assets/img/projects/p05/t/18.jpg",
+    "k": "plan",
+    "r": 1.2
+   },
+   {
+    "s": "assets/img/projects/p05/19.jpg",
+    "t": "assets/img/projects/p05/t/19.jpg",
+    "k": "plan",
+    "r": 1.25
+   },
+   {
+    "s": "assets/img/projects/p05/20.jpg",
+    "t": "assets/img/projects/p05/t/20.jpg",
+    "k": "plan",
+    "r": 1.25
+   },
+   {
+    "s": "assets/img/projects/p05/21.jpg",
+    "t": "assets/img/projects/p05/t/21.jpg",
+    "k": "plan",
+    "r": 1.003
+   },
+   {
+    "s": "assets/img/projects/p05/22.jpg",
+    "t": "assets/img/projects/p05/t/22.jpg",
+    "k": "plan",
+    "r": 1.003
+   },
+   {
+    "s": "assets/img/projects/p05/23.jpg",
+    "t": "assets/img/projects/p05/t/23.jpg",
+    "k": "plan",
+    "r": 1
+   },
+   {
+    "s": "assets/img/projects/p05/24.jpg",
+    "t": "assets/img/projects/p05/t/24.jpg",
+    "k": "plan",
+    "r": 2.586
+   },
+   {
+    "s": "assets/img/projects/p05/25.jpg",
+    "t": "assets/img/projects/p05/t/25.jpg",
+    "k": "plan",
+    "r": 2.586
+   },
+   {
+    "s": "assets/img/projects/p05/26.jpg",
+    "t": "assets/img/projects/p05/t/26.jpg",
+    "k": "plan",
+    "r": 2.467
+   },
+   {
+    "s": "assets/img/projects/p05/27.jpg",
+    "t": "assets/img/projects/p05/t/27.jpg",
+    "k": "plan",
+    "r": 1
+   }
+  ],
+  "ar": {
+   "title": "فيلا حجازية – حي الفنار",
+   "client": "",
+   "location": "حي الفنار، جدة",
+   "type": "فيلا سكنية (أرضي + أول + ملحق)",
+   "scope": "التصميم المعماري + ملف موجهات العمارة السعودية + التأثيث والإظهار الداخلي + لوحة الخامات",
+   "desc": "جناحان متماثلان خلف واجهة حجازية بتشطيب رملي ورواشين خشبية ومداخل مقوسة. صُمم المخطط ليفصل حركة الضيوف عن العائلة: مجلس للرجال وآخر للنساء لكل منهما مدخله ومغاسله، وصالة تتوسطها منورات زجاجية تُدخل الضوء إلى قلب البيت، وملحق علوي يفتح على سطح مظلل. أُظهرت الفراغات مفروشة بالكامل لتقرأ الأسرة بيتها قبل أن يُبنى."
+  },
+  "en": {
+   "title": "Hejazi Villa — Al-Fanar",
+   "client": "",
+   "location": "Al-Fanar, Jeddah",
+   "type": "Villa (G + 1 + annex)",
+   "scope": "Architectural design · Saudi Architecture guideline file · furnished interior visualisation · material board",
+   "desc": "Two mirrored wings behind a sand-toned Hejazi facade with timber rawashin and arched entrances. The plan separates guests from family: men's and women's majlis each with its own entry and washroom, a central hall lit by glazed light wells, and a roof annex opening onto a shaded terrace. Every space was visualised fully furnished so the family could read the house before it was built."
+  },
+  "book": [
+   {
+    "ar": "جولة في الفيلا — دليل المساقط والفراغات",
+    "en": "Villa walkthrough — plans & spaces guide",
+    "href": "files/fatni-villa-tour.pdf",
+    "pages": 28,
+    "mb": 3
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "n": "04",
+  "tier": "A",
+  "featured": true,
+  "year": "2026",
+  "cats": [
+   "commercial",
+   "hejazi"
+  ],
+  "area": {
+   "ar": "",
+   "en": ""
+  },
+  "images": [
+   {
+    "s": "assets/img/projects/p07/01.jpg",
+    "t": "assets/img/projects/p07/t/01.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/02.jpg",
+    "t": "assets/img/projects/p07/t/02.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/03.jpg",
+    "t": "assets/img/projects/p07/t/03.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/04.jpg",
+    "t": "assets/img/projects/p07/t/04.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/05.jpg",
+    "t": "assets/img/projects/p07/t/05.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/06.jpg",
+    "t": "assets/img/projects/p07/t/06.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/07.jpg",
+    "t": "assets/img/projects/p07/t/07.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/08.jpg",
+    "t": "assets/img/projects/p07/t/08.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/09.jpg",
+    "t": "assets/img/projects/p07/t/09.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/10.jpg",
+    "t": "assets/img/projects/p07/t/10.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/11.jpg",
+    "t": "assets/img/projects/p07/t/11.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/12.jpg",
+    "t": "assets/img/projects/p07/t/12.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/13.jpg",
+    "t": "assets/img/projects/p07/t/13.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/14.jpg",
+    "t": "assets/img/projects/p07/t/14.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/15.jpg",
+    "t": "assets/img/projects/p07/t/15.jpg",
+    "k": "render",
+    "r": 1.778
+   },
+   {
+    "s": "assets/img/projects/p07/16.jpg",
+    "t": "assets/img/projects/p07/t/16.jpg",
+    "k": "plan",
+    "r": 3.17
+   },
+   {
+    "s": "assets/img/projects/p07/17.jpg",
+    "t": "assets/img/projects/p07/t/17.jpg",
+    "k": "plan",
+    "r": 3.17
+   },
+   {
+    "s": "assets/img/projects/p07/18.jpg",
+    "t": "assets/img/projects/p07/t/18.jpg",
+    "k": "plan",
+    "r": 1.777
+   },
+   {
+    "s": "assets/img/projects/p07/19.jpg",
+    "t": "assets/img/projects/p07/t/19.jpg",
+    "k": "plan",
+    "r": 1.777
+   },
+   {
+    "s": "assets/img/projects/p07/20.jpg",
+    "t": "assets/img/projects/p07/t/20.jpg",
+    "k": "plan",
+    "r": 1.777
+   },
+   {
+    "s": "assets/img/projects/p07/21.jpg",
+    "t": "assets/img/projects/p07/t/21.jpg",
+    "k": "plan",
+    "r": 1.777
+   },
+   {
+    "s": "assets/img/projects/p07/22.jpg",
+    "t": "assets/img/projects/p07/t/22.jpg",
+    "k": "plan",
+    "r": 1.777
+   }
+  ],
+  "ar": {
+   "title": "محلات تجارية – حجازي ساحلي معاصر",
+   "client": "",
+   "location": "حي الشراع، جدة",
+   "type": "مبنى محلات تجارية",
+   "scope": "التصميم + ملف الهوية العمرانية (تعديل ديسمبر 2026) + المناظير النهارية والليلية + لوحة الألوان والمواد",
+   "desc": "صف محلات على شكل حرف L يحتضن ساحة مواقف وحديقة وسطية بجلسات خشبية. الواجهات بيج فاتح بإطارات حجرية بارزة، وتغطي الواجهات الزجاجية مشربيات من شرائح خشبية تتحول ليلاً إلى فوانيس هادئة، مع شرافات ونقش محفور مستوحى من العمارة الحجازية الساحلية. هذا هو الإخراج الأخير بعد معالجة ملاحظات الهيئة."
+  },
+  "en": {
+   "title": "Retail Block — Contemporary Coastal Hejazi",
+   "client": "",
+   "location": "Al-Shiraa, Jeddah",
+   "type": "Retail building",
+   "scope": "Design · urban identity file (Dec 2026 revision) · day & night perspectives · colour & material board",
+   "desc": "An L-shaped row of shops wrapping a parking court and a central garden with timber seating. Light beige facades with projecting stone frames; timber-slat mashrabiya screens over the shopfronts glow like lanterns at night, with crenellations and carved motifs drawn from coastal Hejazi architecture. This is the final output after addressing the authority's review notes."
+  },
+  "book": [
+   {
+    "ar": "المناظير النهائية — نهاراً وليلاً",
+    "en": "Final perspectives — day & night",
+    "href": "files/hayat-commercial-perspectives.pdf",
+    "pages": 17,
+    "mb": 3
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "n": "05",
   "tier": "A",
   "featured": true,
   "year": "2025",
@@ -263,7 +886,7 @@ window.PROJECTS = [
  },
  {
   "id": "p03",
-  "n": "03",
+  "n": "06",
   "tier": "A",
   "featured": true,
   "year": "2025",
@@ -361,7 +984,7 @@ window.PROJECTS = [
  },
  {
   "id": "p04",
-  "n": "04",
+  "n": "07",
   "tier": "A",
   "featured": true,
   "year": "2025",
@@ -440,120 +1063,8 @@ window.PROJECTS = [
   }
  },
  {
-  "id": "p05",
-  "n": "05",
-  "tier": "B",
-  "featured": false,
-  "year": "2026",
-  "cats": [
-   "residential",
-   "hejazi"
-  ],
-  "area": {
-   "ar": "",
-   "en": ""
-  },
-  "images": [
-   {
-    "s": "assets/img/projects/p05/07.jpg",
-    "t": "assets/img/projects/p05/t/07.jpg",
-    "k": "render",
-    "r": 1.408
-   },
-   {
-    "s": "assets/img/projects/p05/08.jpg",
-    "t": "assets/img/projects/p05/t/08.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/01.jpg",
-    "t": "assets/img/projects/p05/t/01.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/02.jpg",
-    "t": "assets/img/projects/p05/t/02.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/03.jpg",
-    "t": "assets/img/projects/p05/t/03.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/04.jpg",
-    "t": "assets/img/projects/p05/t/04.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/05.jpg",
-    "t": "assets/img/projects/p05/t/05.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/06.jpg",
-    "t": "assets/img/projects/p05/t/06.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/09.jpg",
-    "t": "assets/img/projects/p05/t/09.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p05/10.jpg",
-    "t": "assets/img/projects/p05/t/10.jpg",
-    "k": "plan",
-    "r": 1.484
-   },
-   {
-    "s": "assets/img/projects/p05/11.jpg",
-    "t": "assets/img/projects/p05/t/11.jpg",
-    "k": "plan",
-    "r": 1.208
-   },
-   {
-    "s": "assets/img/projects/p05/12.jpg",
-    "t": "assets/img/projects/p05/t/12.jpg",
-    "k": "plan",
-    "r": 1.158
-   },
-   {
-    "s": "assets/img/projects/p05/13.jpg",
-    "t": "assets/img/projects/p05/t/13.jpg",
-    "k": "plan",
-    "r": 1.156
-   }
-  ],
-  "ar": {
-   "title": "فيلا سكنية – طراز حجازي انتقالي",
-   "client": "",
-   "location": "حي الفنار، جدة",
-   "type": "فيلا سكنية (أرضي + أول + ملحق)",
-   "scope": "التصميم + ملف تطبيق موجهات العمارة السعودية + لوحة الألوان والخامات",
-   "desc": "كتلة متزنة بتشطيب رملي فاتح يتلاءم مع البيئة الساحلية، ورواشين خشبية ومداخل مقوسة بأبواب خشبية مصمتة، يتوجها إفريز علوي بفتحات مقوسة متكررة مستوحاة من الزخارف الحجازية."
-  },
-  "en": {
-   "title": "Transitional Hejazi Villa",
-   "client": "",
-   "location": "Al-Fanar, Jeddah",
-   "type": "Villa (G + 1 + annex)",
-   "scope": "Design · Saudi Architecture guideline file · colour & material board",
-   "desc": "A balanced sand-toned mass suited to the coastal climate, timber rawashin and arched solid-wood entrances, crowned by a frieze of repeated arched openings drawn from Hejazi ornament."
-  },
-  "vid": "assets/video/p05.mp4"
- },
- {
   "id": "p06",
-  "n": "06",
+  "n": "08",
   "tier": "B",
   "featured": false,
   "year": "2026",
@@ -706,108 +1217,8 @@ window.PROJECTS = [
   "vid": "assets/video/p06.mp4"
  },
  {
-  "id": "p07",
-  "n": "07",
-  "tier": "B",
-  "featured": false,
-  "year": "2026",
-  "cats": [
-   "commercial",
-   "hejazi"
-  ],
-  "area": {
-   "ar": "",
-   "en": ""
-  },
-  "images": [
-   {
-    "s": "assets/img/projects/p07/01.jpg",
-    "t": "assets/img/projects/p07/t/01.jpg",
-    "k": "render",
-    "r": 1.791
-   },
-   {
-    "s": "assets/img/projects/p07/02.jpg",
-    "t": "assets/img/projects/p07/t/02.jpg",
-    "k": "render",
-    "r": 1.791
-   },
-   {
-    "s": "assets/img/projects/p07/03.jpg",
-    "t": "assets/img/projects/p07/t/03.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/04.jpg",
-    "t": "assets/img/projects/p07/t/04.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/05.jpg",
-    "t": "assets/img/projects/p07/t/05.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/06.jpg",
-    "t": "assets/img/projects/p07/t/06.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/07.jpg",
-    "t": "assets/img/projects/p07/t/07.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/08.jpg",
-    "t": "assets/img/projects/p07/t/08.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/09.jpg",
-    "t": "assets/img/projects/p07/t/09.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/10.jpg",
-    "t": "assets/img/projects/p07/t/10.jpg",
-    "k": "render",
-    "r": 1.778
-   },
-   {
-    "s": "assets/img/projects/p07/11.jpg",
-    "t": "assets/img/projects/p07/t/11.jpg",
-    "k": "render",
-    "r": 1.778
-   }
-  ],
-  "ar": {
-   "title": "مبنى محلات ومطاعم تجاري",
-   "client": "",
-   "location": "حي الشراع، جدة",
-   "type": "مبنى تجاري",
-   "scope": "التصميم + ملف تطبيق الموجهات + الإظهار النهاري والليلي",
-   "desc": "مبنى تجاري بالنمط الحجازي الساحلي المعاصر: واجهة بيج فاتحة وواجهات زجاجية عريضة مؤطرة بالخشب، ساحة أمامية للمواقف والجلسات، وإضاءة تبرز إيقاع الفتحات ليلاً."
-  },
-  "en": {
-   "title": "Commercial Retail & Dining Block",
-   "client": "",
-   "location": "Al-Shiraa, Jeddah",
-   "type": "Commercial building",
-   "scope": "Design · guideline file · day & night visualisation",
-   "desc": "Retail and dining in the contemporary coastal Hejazi style: light beige facade, wide glazed shopfronts framed in timber, and a front plaza for parking and seating."
-  },
-  "vid": "assets/video/p07.mp4"
- },
- {
   "id": "p08",
-  "n": "08",
+  "n": "09",
   "tier": "B",
   "featured": false,
   "year": "2024",
@@ -989,7 +1400,7 @@ window.PROJECTS = [
  },
  {
   "id": "p09",
-  "n": "09",
+  "n": "10",
   "tier": "B",
   "featured": false,
   "year": "2025",
@@ -1045,7 +1456,7 @@ window.PROJECTS = [
  },
  {
   "id": "p10",
-  "n": "10",
+  "n": "11",
   "tier": "B",
   "featured": false,
   "year": "2025",
@@ -1137,7 +1548,7 @@ window.PROJECTS = [
  },
  {
   "id": "p11",
-  "n": "11",
+  "n": "12",
   "tier": "B",
   "featured": false,
   "year": "2025 – 2026",
@@ -1205,7 +1616,7 @@ window.PROJECTS = [
  },
  {
   "id": "p12",
-  "n": "12",
+  "n": "13",
   "tier": "B",
   "featured": false,
   "year": "2025",
@@ -1333,7 +1744,7 @@ window.PROJECTS = [
  },
  {
   "id": "p13",
-  "n": "13",
+  "n": "14",
   "tier": "C",
   "featured": false,
   "year": "2025",
@@ -1401,7 +1812,7 @@ window.PROJECTS = [
  },
  {
   "id": "p14",
-  "n": "14",
+  "n": "15",
   "tier": "C",
   "featured": false,
   "year": "2026",
@@ -1470,7 +1881,7 @@ window.PROJECTS = [
  },
  {
   "id": "p15",
-  "n": "15",
+  "n": "16",
   "tier": "C",
   "featured": false,
   "year": "2024",
@@ -1592,7 +2003,7 @@ window.PROJECTS = [
  },
  {
   "id": "p16",
-  "n": "16",
+  "n": "17",
   "tier": "C",
   "featured": false,
   "year": "2024",
@@ -1666,7 +2077,7 @@ window.PROJECTS = [
  },
  {
   "id": "p17",
-  "n": "17",
+  "n": "18",
   "tier": "C",
   "featured": false,
   "year": "2024",
@@ -1728,7 +2139,7 @@ window.PROJECTS = [
  },
  {
   "id": "p18",
-  "n": "18",
+  "n": "19",
   "tier": "C",
   "featured": false,
   "year": "2024",
@@ -1808,7 +2219,7 @@ window.PROJECTS = [
  },
  {
   "id": "p19",
-  "n": "19",
+  "n": "20",
   "tier": "C",
   "featured": false,
   "year": "2025",
@@ -1870,7 +2281,7 @@ window.PROJECTS = [
  },
  {
   "id": "p20",
-  "n": "20",
+  "n": "21",
   "tier": "C",
   "featured": false,
   "year": "2025",
@@ -1932,7 +2343,7 @@ window.PROJECTS = [
  },
  {
   "id": "p21",
-  "n": "21",
+  "n": "22",
   "tier": "C",
   "featured": false,
   "year": "2026",
@@ -2019,7 +2430,7 @@ window.PROJECTS = [
  },
  {
   "id": "p22",
-  "n": "22",
+  "n": "23",
   "tier": "C",
   "featured": false,
   "year": "2026",
@@ -2063,7 +2474,7 @@ window.PROJECTS = [
  },
  {
   "id": "p23",
-  "n": "23",
+  "n": "24",
   "tier": "C",
   "featured": false,
   "year": "2026",

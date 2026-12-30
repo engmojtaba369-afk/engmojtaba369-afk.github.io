@@ -331,6 +331,7 @@
     const row = (k, v) => v ? `<div><dt>${t(k)}</dt><dd>${v}</dd></div>` : "";
     $("#csInfo").innerHTML = `<em class="alt-t">${L === "ar" ? cp.en.title : cp.ar.title}</em><dl>${row("m_client", d.client)}${row("m_loc", d.location)}${row("m_type", d.type)}${row("m_area", cp.area[L])}${row("m_year", cp.year)}${row("m_scope", d.scope)}</dl><p>${d.desc}</p>
       <div class="cs-count"><b>${rs.length}</b><span>${t("renders")}</span>${dw.length ? `<b>${dw.length}</b><span>${t("drawings")}</span>` : ""}</div>
+      ${(cp.book || []).length ? `<div class="cs-books">${cp.book.map(b => `<a class="cs-book" target="_blank" rel="noopener" href="${b.href}" data-book="${cp.id}"><span class="bk-ic">PDF</span><span><b>${b[L]}</b><small>${b.pages} ${L === "ar" ? "صفحة" : "pages"} · ${b.mb} ${L === "ar" ? "ميجابايت" : "MB"}</small></span></a>`).join("")}</div>` : ""}
       <a class="btn gold sm" target="_blank" rel="noopener" href="${waLink(t("wa_sim")(d.title, OFFICE[L]))}">${L === "ar" ? "أريد مشروعاً مشابهاً" : "I want something similar"} ↗</a>`;
     $("#csTabs").innerHTML = dw.length ? ["all", "renders", "drawings"].map(k => `<button data-t="${k}" class="${k === cTab ? "on" : ""}">${t(k === "all" ? "all_imgs" : k)} <small>${k === "all" ? cp.images.length : k === "renders" ? rs.length : dw.length}</small></button>`).join("") : "";
     renderCaseGal();
