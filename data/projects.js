@@ -522,7 +522,7 @@ window.PROJECTS = [
    {
     "ar": "جولة في الفيلا — دليل المساقط والفراغات",
     "en": "Villa walkthrough — plans & spaces guide",
-    "href": "files/fatni-villa-tour.pdf",
+    "href": "files/hejazi-villa-tour.pdf",
     "pages": 28,
     "mb": 3
    }
@@ -646,18 +646,6 @@ window.PROJECTS = [
     "r": 3.17
    },
    {
-    "s": "assets/img/projects/p07/18.jpg",
-    "t": "assets/img/projects/p07/t/18.jpg",
-    "k": "plan",
-    "r": 1.777
-   },
-   {
-    "s": "assets/img/projects/p07/19.jpg",
-    "t": "assets/img/projects/p07/t/19.jpg",
-    "k": "plan",
-    "r": 1.777
-   },
-   {
     "s": "assets/img/projects/p07/20.jpg",
     "t": "assets/img/projects/p07/t/20.jpg",
     "k": "plan",
@@ -668,12 +656,6 @@ window.PROJECTS = [
     "t": "assets/img/projects/p07/t/21.jpg",
     "k": "plan",
     "r": 1.777
-   },
-   {
-    "s": "assets/img/projects/p07/22.jpg",
-    "t": "assets/img/projects/p07/t/22.jpg",
-    "k": "plan",
-    "r": 1.777
    }
   ],
   "ar": {
@@ -682,7 +664,7 @@ window.PROJECTS = [
    "location": "حي الشراع، جدة",
    "type": "مبنى محلات تجارية",
    "scope": "التصميم + ملف الهوية العمرانية (تعديل ديسمبر 2026) + المناظير النهارية والليلية + لوحة الألوان والمواد",
-   "desc": "صف محلات على شكل حرف L يحتضن ساحة مواقف وحديقة وسطية بجلسات خشبية. الواجهات بيج فاتح بإطارات حجرية بارزة، وتغطي الواجهات الزجاجية مشربيات من شرائح خشبية تتحول ليلاً إلى فوانيس هادئة، مع شرافات ونقش محفور مستوحى من العمارة الحجازية الساحلية. هذا هو الإخراج الأخير بعد معالجة ملاحظات الهيئة."
+   "desc": "صف محلات على شكل حرف L يحتضن ساحة مواقف وحديقة وسطية بجلسات خشبية. الواجهات بيج فاتح بإطارات حجرية بارزة، وتغطي الواجهات الزجاجية مشربيات من شرائح خشبية تتحول ليلاً إلى فوانيس هادئة، مع شرافات ونقش محفور مستوحى من العمارة الحجازية الساحلية."
   },
   "en": {
    "title": "Retail Block — Contemporary Coastal Hejazi",
@@ -690,13 +672,13 @@ window.PROJECTS = [
    "location": "Al-Shiraa, Jeddah",
    "type": "Retail building",
    "scope": "Design · urban identity file (Dec 2026 revision) · day & night perspectives · colour & material board",
-   "desc": "An L-shaped row of shops wrapping a parking court and a central garden with timber seating. Light beige facades with projecting stone frames; timber-slat mashrabiya screens over the shopfronts glow like lanterns at night, with crenellations and carved motifs drawn from coastal Hejazi architecture. This is the final output after addressing the authority's review notes."
+   "desc": "An L-shaped row of shops wrapping a parking court and a central garden with timber seating. Light beige facades with projecting stone frames; timber-slat mashrabiya screens over the shopfronts glow like lanterns at night, with crenellations and carved motifs drawn from coastal Hejazi architecture."
   },
   "book": [
    {
     "ar": "المناظير النهائية — نهاراً وليلاً",
     "en": "Final perspectives — day & night",
-    "href": "files/hayat-commercial-perspectives.pdf",
+    "href": "files/hejazi-retail-perspectives.pdf",
     "pages": 17,
     "mb": 3
    }

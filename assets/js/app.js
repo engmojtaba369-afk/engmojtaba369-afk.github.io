@@ -252,7 +252,7 @@
 
 
   /* ---------------- projects: showcase ---------------- */
-  const FEAT = ["p01", "p02", "p03", "p06", "p07", "p08", "p12", "p23"].map(id => PROJECTS.find(p => p.id === id)).filter(Boolean);
+  const FEAT = ["p01", "p24", "p05", "p02", "p03", "p06", "p07", "p08", "p12", "p23"].map(id => PROJECTS.find(p => p.id === id)).filter(Boolean);
   const renders = p => p.images.filter(x => x.k === "render");
   const totalImgs = PROJECTS.reduce((a, p) => a + p.images.length, 0);
   let fi = 0, fImg = 0, fTimer, fPaused = false;
